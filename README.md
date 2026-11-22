@@ -55,3 +55,7 @@ remote_agent_context로 C:/CubaseMixAI/session을 읽고 분석 결과와 현재
 ## MIDI 트랙 표현
 
 `midi_track_info` → `draw_midi_track_expression` → `remote_import_midi`로 지정 MIDI 트랙·채널·박자 구간의 피치벤드·모듈레이션·애프터터치를 편집합니다. 새 MIDI 파일을 만들어 가져오는 방식이며 기존 Cubase 파트를 직접 수정하지 않습니다. [사용 예시](docs/midi-track.md).
+
+## Codex MIDI 작곡·변주·채보
+
+`compose_midi`로 멜로디·코드·베이스·드럼을 멀티트랙 MIDI로 생성하고, `inspect_midi_notes`와 `transform_midi_notes`로 기존 MIDI를 분석·변형·반복 확장합니다. 자연어 해석과 새 악구 작곡은 Codex가 담당합니다. 선택적 `transcribe_audio_midi`는 Basic Pitch 설치 후 WAV를 MIDI로 채보합니다. [설정과 요청 예시](docs/midi-composer.md).
