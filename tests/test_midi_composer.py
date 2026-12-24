@@ -87,5 +87,5 @@ def test_mcp_registration():
     async def run():
         names={t.name for t in await server.list_tools()}
         assert {'compose_midi','inspect_midi_notes','transform_midi_notes','transcribe_audio_midi'}<=names
-        assert len(names)==55
+        assert len(names)==63
     asyncio.run(run())

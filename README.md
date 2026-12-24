@@ -59,3 +59,7 @@ remote_agent_context로 C:/CubaseMixAI/session을 읽고 분석 결과와 현재
 ## Codex MIDI 작곡·변주·채보
 
 `compose_midi`로 멜로디·코드·베이스·드럼을 멀티트랙 MIDI로 생성하고, `inspect_midi_notes`와 `transform_midi_notes`로 기존 MIDI를 분석·변형·반복 확장합니다. 자연어 해석과 새 악구 작곡은 Codex가 담당합니다. 선택적 `transcribe_audio_midi`는 Basic Pitch 설치 후 WAV를 MIDI로 채보합니다. [설정과 요청 예시](docs/midi-composer.md).
+
+## ACE Music V1 Flash
+
+[Windows 설치와 Codex 사용법](docs/ace.md) · 로컬 ACE 서비스에서 생성, WAV 스템 분리, MIDI 채보를 요청하고 결과를 분석하거나 Cubase로 가져올 수 있습니다. MCP 도구는 총 63개입니다.

@@ -1,4 +1,6 @@
 from mcp.server.fastmcp import FastMCP
+from .ace import (ace_status, ace_generate, ace_separate_stems, ace_transcribe,
+                  ace_export, ace_reference_analysis, ace_roughmix, ace_import_cubase)
 from .analysis import analyze, compare, analyze_stems
 from .proposals import recommend
 from .engine import integrate, propose_reference
@@ -24,7 +26,9 @@ from .midi_track import midi_track_info, draw_midi_track_expression
 from .roughmix import roughmix_analyze, roughmix_review, roughmix_propose, roughmix_evaluate
 
 server = FastMCP('CubaseMixAI')
-for function in (compose_midi, inspect_midi_notes, transform_midi_notes, transcribe_audio_midi, create_midi_automation, midi_track_info, draw_midi_track_expression, remote_import_midi, remote_midi_file_command, remote_insert_parameters, remote_configure_insert, roughmix_analyze, roughmix_review, roughmix_propose, roughmix_evaluate, analyze,compare,analyze_stems,recommend,integrate,propose_reference,evaluate_render,
+for function in (ace_status, ace_generate, ace_separate_stems, ace_transcribe,
+                 ace_export, ace_reference_analysis, ace_roughmix, ace_import_cubase,
+                 compose_midi, inspect_midi_notes, transform_midi_notes, transcribe_audio_midi, create_midi_automation, midi_track_info, draw_midi_track_expression, remote_import_midi, remote_midi_file_command, remote_insert_parameters, remote_configure_insert, roughmix_analyze, roughmix_review, roughmix_propose, roughmix_evaluate, analyze,compare,analyze_stems,recommend,integrate,propose_reference,evaluate_render,
                  compare_sections,export_ab,export_report,clap_compare,backup_project,verify_backup,
                  restore_project,calibration_report,master_chain,create_render_job,finish_render_job,
                  remote_rerender_mix,remote_import_wav,remote_batch_volume,remote_find_insert,remote_map_insert,
